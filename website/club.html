@@ -412,6 +412,32 @@ fieldset.field { border: 0; border-bottom: 1px solid var(--line-d); margin: 0; p
 .fcard .btn.solid{white-space:nowrap;letter-spacing:.1em!important}
 .fcard .note:empty{display:none}
 @media(max-width:600px){.wz-nav button,.fcard .btn.solid{padding:16px 14px!important;font-size:11px!important}}
+</style><style>
+/* check-up intake form on a clipboard */
+.fcard{margin-top:40px;border-radius:4px!important;background:#FBF8F2 repeating-linear-gradient(180deg,transparent 0 31px,rgba(122,20,36,.06) 31px 32px)!important;box-shadow:0 0 0 14px #6e4a30,0 0 0 15px #553823,0 44px 70px -24px rgba(0,0,0,.75)!important;overflow:visible!important}
+.fcard::before{content:"";position:absolute;top:-40px;left:50%;width:170px;height:52px;margin-left:-85px;border-radius:10px 10px 14px 14px;background:linear-gradient(180deg,#e9e9ec,#a9abb2 55%,#d7d8dc);box-shadow:0 6px 10px rgba(0,0,0,.35),inset 0 1px 0 #fff;z-index:3}
+.fcard::after{content:"";position:absolute;top:-28px;left:50%;width:54px;height:16px;margin-left:-27px;border-radius:8px;background:#6e4a30;box-shadow:inset 0 2px 3px rgba(0,0,0,.5);z-index:4}
+.fcard .ph-head{padding-top:34px!important;border-bottom:2px solid #7A1424!important}
+.fcard .ph-head strong{font:400 24px Italiana,Georgia,serif;letter-spacing:.02em;color:#1c1214}
+.fcard .ph-av{border-radius:4px!important;background:none!important;border:2px solid #7A1424;color:#7A1424!important;font-weight:700}
+.fcard .ph-av::before{content:"";}
+.wz-meta{font-family:"Courier New",monospace!important;letter-spacing:.08em!important}
+.wz-bar{height:2px!important;border-radius:0!important;background:repeating-linear-gradient(90deg,rgba(122,20,36,.25) 0 6px,transparent 6px 10px)!important}
+.wz-bar i{border-radius:0!important;background:#7A1424!important}
+.fcard .wz-q,.fcard .wz-step fieldset legend{font-size:26px!important}
+.fcard label,.fcard legend{font-family:"Courier New",monospace!important;letter-spacing:.06em!important;color:#5a2a32!important}
+.fcard input,.fcard textarea{background:transparent!important;border:0!important;border-bottom:1.5px solid rgba(30,20,20,.45)!important;border-radius:0!important;padding:8px 2px!important;font:400 20px Marcellus,Georgia,serif!important;color:#1f2f6b!important;box-shadow:none!important}
+.fcard input:focus,.fcard textarea:focus{border-bottom-color:#7A1424!important;box-shadow:0 2px 0 0 #7A1424!important;background:rgba(122,20,36,.03)!important}
+.fcard .chips{gap:6px 18px!important}
+.fcard .chip{background:transparent!important;border:0!important;border-radius:0!important;padding:10px 4px 10px 38px!important;font:400 17px Marcellus,Georgia,serif!important;color:#1c1214!important;box-shadow:none!important;transform:none!important}
+.fcard .chip:hover{background:rgba(122,20,36,.05)!important}
+.fcard .chip::after{left:6px!important;right:auto!important;width:20px!important;height:20px!important;border-radius:3px!important;border:1.8px solid #3a2a2c!important;background:#fff!important;transform:none!important}
+.fcard .chip[aria-pressed=true]{background:transparent!important;color:#1f2f6b!important}
+.fcard .chip[aria-pressed=true]::after{border-color:#1f2f6b!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3.5 10.5l4.2 4.5L17 3.5' fill='none' stroke='%231f2f6b' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat!important}
+.wz-next,.fcard .btn.solid{border-radius:2px!important}
+.wz-back{border-radius:2px!important}
+.fcard .thanks .kick{display:inline-block;border:3px solid #7A1424;color:#7A1424!important;padding:6px 14px;font:700 16px "Courier New",monospace!important;letter-spacing:.2em;transform:rotate(-6deg);margin-bottom:18px}
+@media(max-width:600px){.fcard{box-shadow:0 0 0 9px #6e4a30,0 0 0 10px #553823,0 30px 50px -20px rgba(0,0,0,.7)!important}.fcard::before{width:130px;margin-left:-65px}}
 </style></head>
 <body class="fp"><script>try{sessionStorage.setItem("bb-in","1")}catch(e){}</script>
 <div class="stage" id="stage" role="dialog" aria-label="Welcome">
@@ -455,7 +481,7 @@ fieldset.field { border: 0; border-bottom: 1px solid var(--line-d); margin: 0; p
 <section class="card rv"><p class="kick">Where we go</p><h2 class="big hl">A FEW OF OUR PLACES</h2><ul class="lines vgrid"><li class="rv"><span class="n">01</span><a href="https://www.laopera.org/" target="_blank" rel="noopener"><b>Dorothy Chandler Pavilion</b></a><small>Downtown</small><p>Home of LA Opera.</p></li><li class="rv"><span class="n">02</span><a href="https://www.laphil.com/" target="_blank" rel="noopener"><b>Walt Disney Concert Hall</b></a><small>Downtown</small><p>The LA Phil.</p></li><li class="rv"><span class="n">03</span><a href="https://www.centertheatregroup.org/" target="_blank" rel="noopener"><b>Ahmanson Theatre</b></a><small>Downtown</small><p>Plays and musicals from Center Theatre Group.</p></li><li class="rv"><span class="n">04</span><a href="https://www.thebroad.org/" target="_blank" rel="noopener"><b>The Broad</b></a><small>Downtown</small><p>Contemporary art, with free general admission.</p></li><li class="rv"><span class="n">05</span><a href="https://www.hollywoodbowl.com/" target="_blank" rel="noopener"><b>Hollywood Bowl</b></a><small>Hollywood</small><p>Summer concerts under the stars.</p></li><li class="rv"><span class="n">06</span><a href="https://www.broadwayinhollywood.com/" target="_blank" rel="noopener"><b>Hollywood Pantages Theatre</b></a><small>Hollywood</small><p>Touring Broadway in an Art Deco palace.</p></li><li class="rv"><span class="n">07</span><a href="https://www.catalinajazzclub.com/" target="_blank" rel="noopener"><b>Catalina Jazz Club</b></a><small>Hollywood</small><p>Dinner and a set.</p></li><li class="rv"><span class="n">08</span><a href="https://www.getty.edu/" target="_blank" rel="noopener"><b>The Getty Center</b></a><small>Westside</small><p>Art, gardens and the view.</p></li><li class="rv"><span class="n">09</span><a href="https://www.lacma.org/" target="_blank" rel="noopener"><b>LACMA</b></a><small>Mid-City</small><p>Stay until Urban Light comes on.</p></li><li class="rv"><span class="n">10</span><a href="https://hammer.ucla.edu/" target="_blank" rel="noopener"><b>Hammer Museum</b></a><small>Westwood</small><p>Free, and minutes from UCLA.</p></li><li class="rv"><span class="n">11</span><a href="https://www.scfta.org/" target="_blank" rel="noopener"><b>Segerstrom Center for the Arts</b></a><small>Orange County</small><p>Ballet, Broadway and the Pacific Symphony in Costa Mesa.</p></li></ul></section>
 <section class="card dark rv" id="join"><div class="two"><div><p class="kick">Sign up</p><h2 class="big hl">JOIN US</h2><p class="body intro-p">A few quick questions so I can get to know you. Your answers come straight to me, and I’ll add you to the group.</p>
 <ul class="lines"><li><span class="n">i</span><b>Free</b><p>You only pay for your own tickets.</p></li><li><span class="n">ii</span><b>WhatsApp</b><p>That’s where shows get posted.</p></li><li><span class="n">iii</span><b>Anyone</b><p>First-timers and season-ticket holders.</p></li></ul></div>
-<div class="fcard"><div class="ph-head"><span class="ph-av">E</span><div><strong>The Encore Society</strong><small>Takes 2 minutes</small></div></div><div class="ph-scr"><div class="fform"><form class="form" data-form-id="22280d63-076e-4e1b-9f5f-2e2333d771e2" novalidate>
+<div class="fcard"><div class="ph-head"><span class="ph-av">E</span><div><strong>New member intake</strong><small>The Encore Society · takes 2 minutes</small></div></div><div class="ph-scr"><div class="fform"><form class="form" data-form-id="22280d63-076e-4e1b-9f5f-2e2333d771e2" novalidate>
 <div class="wf-fields" aria-busy="true"><div class="field sk"></div><div class="field sk"></div><div class="field sk"></div></div>
 <button class="btn solid" type="submit" disabled>Send my answers <span class="arw" aria-hidden="true">→</span></button>
 <p class="note" aria-live="polite"></p>
@@ -774,7 +800,7 @@ function build(){if(built||slot.querySelector('.sk')||!slot.querySelector('.fiel
  var top=document.createElement('div');top.className='wz-top';top.innerHTML='<div class="wz-meta"><span class="wz-c"></span><span class="wz-l"></span></div><div class="wz-bar"><i></i></div>';
  card.querySelector('.ph-head').after(top);
  var els=steps.map(function(g,i){var d=document.createElement('div');d.className='wz-step';
-  if(g[0].tagName!=='FIELDSET'){var q=document.createElement('p');q.className='wz-q';q.textContent=i===0?'First, a little about you':'A few more details';d.appendChild(q)}
+  if(g[0].tagName!=='FIELDSET'){var q=document.createElement('p');q.className='wz-q';q.textContent=i===0?'Section A · About you':'A few more details';d.appendChild(q)}
   g.forEach(function(f){d.appendChild(f);if(f.tagName==='FIELDSET'){var h=document.createElement('p');h.className='wz-hint';h.textContent=f.querySelector('[data-multi]')?'Pick as many as you like.':'Pick one.';f.querySelector('legend').after(h)}});
   slot.appendChild(d);return d});
  var sub=form.querySelector('[type=submit]');var nav=document.createElement('div');nav.className='wz-nav';
@@ -790,7 +816,7 @@ function build(){if(built||slot.querySelector('.sk')||!slot.querySelector('.fiel
    if(!v){bad=f;if(e)e.textContent=f.querySelector('.chips')?'Pick one to keep going.':'Please fill this in.';if(inp)inp.setAttribute('aria-invalid','true')}});
   if(bad){var i2=bad.querySelector('input,textarea,.chip');if(i2)i2.focus();}return !bad}
  function show(i,dir){els.forEach(function(e,k){e.classList.toggle('on',k===i);e.classList.toggle('back',k===i&&dir<0)});at=i;
-  top.querySelector('.wz-c').textContent='Step '+(i+1)+' of '+els.length;top.querySelector('.wz-l').textContent=i===els.length-1?'Last one':'';
+  top.querySelector('.wz-c').textContent='Page '+(i+1)+' of '+els.length;top.querySelector('.wz-l').textContent=i===els.length-1?'Last one':'';
   top.querySelector('i').style.width=((i+1)/els.length*100)+'%';
   back.classList.toggle('wz-hide',i===0);next.classList.toggle('wz-hide',i===els.length-1);sub.classList.toggle('wz-hide',i!==els.length-1);
   var sc=card.getBoundingClientRect().top;if(sc<0)card.scrollIntoView({behavior:'smooth',block:'start'})}
