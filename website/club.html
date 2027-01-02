@@ -375,6 +375,43 @@ fieldset.field { border: 0; border-bottom: 1px solid var(--line-d); margin: 0; p
 .fcard .help,.fcard .err{font-size:12px;color:#7a6a6c;margin-top:6px}.fcard .note{color:#7A1424}
 .fcard .sk{background:linear-gradient(90deg,#eee4dc,#f7f0e8,#eee4dc);border-radius:4px;height:52px}
 @media(max-width:600px){.fcard .chips{grid-template-columns:1fr}.fcard .ph-head,.fcard .ph-scr{padding-left:18px;padding-right:18px}}
+</style><style>
+.fcard{position:relative}
+.wz-top{padding:0 28px;margin-top:-4px}
+.wz-meta{display:flex;justify-content:space-between;font:500 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7A1424;margin:18px 0 10px}
+.wz-bar{height:4px;border-radius:4px;background:rgba(122,20,36,.12);overflow:hidden}
+.wz-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7A1424,#B0455A);border-radius:4px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.fcard .wz-step{display:none}
+.fcard .wz-step.on{display:block;animation:wzIn .45s cubic-bezier(.2,.7,.2,1)}
+.fcard .wz-step.back{animation-name:wzBack}
+@keyframes wzIn{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes wzBack{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+.wz-q{font:400 30px/1.15 Italiana,Georgia,serif;color:#1c1214;margin:6px 0 22px}
+.fcard .wz-step fieldset legend{font:400 30px/1.15 Italiana,Georgia,serif!important;letter-spacing:normal!important;text-transform:none!important;color:#1c1214!important;margin:6px 0 8px!important}
+.wz-hint{font:400 13px Inter,system-ui,sans-serif;color:#8a7a7c;margin:0 0 18px}
+.fcard .chip{position:relative;padding-right:44px!important}
+.fcard .chip::after{content:"";position:absolute;right:14px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;border:1.5px solid rgba(122,20,36,.3);transition:all .25s}
+.fcard .chip[aria-pressed=true]::after{border-color:#F6EEE6;background:#F6EEE6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%237A1424' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;transform:scale(1.08)}
+.fcard .chip[aria-pressed=true]{animation:wzPop .3s}
+@keyframes wzPop{50%{transform:scale(.97)}}
+.wz-nav{display:flex;gap:10px;align-items:center;margin-top:8px}
+.wz-nav button{font:500 12px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;border-radius:4px;padding:17px 22px;cursor:pointer;transition:transform .2s,background .2s,opacity .2s}
+.wz-back{background:none;border:1px solid rgba(122,20,36,.25);color:#7A1424}
+.wz-back:hover{background:rgba(122,20,36,.06)}
+.wz-next{flex:1;background:#7A1424;color:#F6EEE6;border:0}
+.wz-next:hover{transform:translateY(-2px)}
+.fcard .wz-hide{display:none!important}
+.fcard .btn.solid{flex:1;margin:0!important}
+.fcard .thanks{padding:30px 0;text-align:center;animation:wzIn .5s}
+.fcard .thanks .kick{display:block;color:#7A1424;margin-bottom:10px}
+.fcard .thanks p{font:400 26px/1.3 Italiana,Georgia,serif;color:#1c1214}
+.fcard .wz-q{font:400 30px/1.15 Italiana,Georgia,serif!important;letter-spacing:normal!important;text-transform:none!important;color:#1c1214!important;margin:6px 0 22px!important}
+.fcard form,.fcard .fform,.fcard .wz-step,.fcard .wz-step fieldset,.fcard .note,.fcard .wz-nav,.fcard .chips{border:0!important;box-shadow:none!important}
+.fcard form::before,.fcard form::after,.fcard .fform::before,.fcard .fform::after{display:none!important}
+.fcard .btn.solid:not([disabled]){opacity:1!important;background:#7A1424!important;color:#F6EEE6!important}
+.fcard .btn.solid{white-space:nowrap;letter-spacing:.1em!important}
+.fcard .note:empty{display:none}
+@media(max-width:600px){.wz-nav button,.fcard .btn.solid{padding:16px 14px!important;font-size:11px!important}}
 </style></head>
 <body class="fp"><script>try{sessionStorage.setItem("bb-in","1")}catch(e){}</script>
 <div class="stage" id="stage" role="dialog" aria-label="Welcome">
@@ -727,4 +764,43 @@ document.querySelectorAll('.mag').forEach(function(m){m.addEventListener('mousem
 
 (function(){var st=document.getElementById('stage');if(!st)return;var b=document.getElementById('enter');b.focus({preventScroll:true});function go(){if(st.classList.contains('unhook'))return;st.classList.add('unhook');setTimeout(open,900)}function open(){st.classList.add('open');document.documentElement.classList.remove('locked');try{sessionStorage.setItem('bb-in','1')}catch(e){}setTimeout(function(){st.remove()},2000)}b.addEventListener('click',go);document.addEventListener('keydown',function k(e){if(e.key==='Escape'){go();document.removeEventListener('keydown',k)}})})();
 </script>
+<script>(function(){
+var card=document.querySelector('.fcard');if(!card)return;var form=card.querySelector('form');var slot=form&&form.querySelector('.wf-fields');if(!slot)return;
+var built=false;
+function build(){if(built||slot.querySelector('.sk')||!slot.querySelector('.field'))return;built=true;
+ var fields=[].slice.call(slot.children),steps=[],cur=null;
+ fields.forEach(function(f){if(f.tagName==='FIELDSET'){steps.push([f]);cur=null}else{if(!cur){cur=[];steps.push(cur)}cur.push(f)}});
+ if(steps.length<2)return;
+ var top=document.createElement('div');top.className='wz-top';top.innerHTML='<div class="wz-meta"><span class="wz-c"></span><span class="wz-l"></span></div><div class="wz-bar"><i></i></div>';
+ card.querySelector('.ph-head').after(top);
+ var els=steps.map(function(g,i){var d=document.createElement('div');d.className='wz-step';
+  if(g[0].tagName!=='FIELDSET'){var q=document.createElement('p');q.className='wz-q';q.textContent=i===0?'First, a little about you':'A few more details';d.appendChild(q)}
+  g.forEach(function(f){d.appendChild(f);if(f.tagName==='FIELDSET'){var h=document.createElement('p');h.className='wz-hint';h.textContent=f.querySelector('[data-multi]')?'Pick as many as you like.':'Pick one.';f.querySelector('legend').after(h)}});
+  slot.appendChild(d);return d});
+ var sub=form.querySelector('[type=submit]');var nav=document.createElement('div');nav.className='wz-nav';
+ nav.innerHTML='<button type="button" class="wz-back">Back</button><button type="button" class="wz-next">Next <span aria-hidden="true">→</span></button>';
+ sub.parentNode.insertBefore(nav,sub);nav.appendChild(sub);
+ var back=nav.querySelector('.wz-back'),next=nav.querySelector('.wz-next'),at=0;
+ function req(el){return /\*/.test((el.querySelector('label,legend')||{}).textContent||'')}
+ function ok(i){var bad=null;[].forEach.call(els[i].querySelectorAll('.field'),function(f){if(bad||!req(f))return;
+   var inp=f.querySelector('input,textarea'),e=f.querySelector('.err');var v=true;
+   if(f.querySelector('.chips'))v=!!f.querySelector('.chip[aria-pressed=true]');
+   else if(inp&&inp.type==='checkbox')v=inp.checked;
+   else if(inp)v=inp.value.trim()&&(inp.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(inp.value.trim()));
+   if(!v){bad=f;if(e)e.textContent=f.querySelector('.chips')?'Pick one to keep going.':'Please fill this in.';if(inp)inp.setAttribute('aria-invalid','true')}});
+  if(bad){var i2=bad.querySelector('input,textarea,.chip');if(i2)i2.focus();}return !bad}
+ function show(i,dir){els.forEach(function(e,k){e.classList.toggle('on',k===i);e.classList.toggle('back',k===i&&dir<0)});at=i;
+  top.querySelector('.wz-c').textContent='Step '+(i+1)+' of '+els.length;top.querySelector('.wz-l').textContent=i===els.length-1?'Last one':'';
+  top.querySelector('i').style.width=((i+1)/els.length*100)+'%';
+  back.classList.toggle('wz-hide',i===0);next.classList.toggle('wz-hide',i===els.length-1);sub.classList.toggle('wz-hide',i!==els.length-1);
+  var sc=card.getBoundingClientRect().top;if(sc<0)card.scrollIntoView({behavior:'smooth',block:'start'})}
+ next.addEventListener('click',function(){if(ok(at))show(at+1,1)});back.addEventListener('click',function(){show(at-1,-1)});
+ form.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&at<els.length-1){e.preventDefault();next.click()}});
+ els.forEach(function(d,i){[].forEach.call(d.querySelectorAll('.chips:not([data-multi]) .chip'),function(c){c.addEventListener('click',function(){var f=c.closest('.field'),e=f.querySelector('.err');if(e)e.textContent='';
+   if(c.getAttribute('aria-pressed')==='true'&&i<els.length-1)setTimeout(function(){if(at===i)show(i+1,1)},420)})})});
+ [].forEach.call(slot.querySelectorAll('input,textarea'),function(inp){inp.addEventListener('input',function(){var e=inp.closest('.field').querySelector('.err');if(e&&!form.dataset.tried)e.textContent=''})});
+ sub.addEventListener('click',function(){setTimeout(function(){var b=slot.querySelector('[aria-invalid=true]');if(b){var k=els.findIndex(function(e){return e.contains(b)});if(k>-1&&k!==at)show(k,-1)}},50)});
+ show(0,1)}
+new MutationObserver(build).observe(slot,{childList:true});build();
+})();</script>
 </body></html>
