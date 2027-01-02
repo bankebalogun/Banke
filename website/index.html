@@ -39,7 +39,7 @@ h2.big{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(50px,6.
 .hero{position:relative;height:820px;max-width:1320px;margin:0 auto}
 .glow{position:absolute;inset:-200px -400px 0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,70%) var(--gy,40%),rgba(122,20,36,.16),rgba(201,163,90,.08) 45%,transparent 70%)}
 .staff{position:absolute;left:420px;right:-400px;top:440px;height:100px;pointer-events:none;background:repeating-linear-gradient(180deg,transparent 0 22px,rgba(122,20,36,.13) 22px 23px);-webkit-mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent)}
-.drift{position:absolute;color:var(--ac);opacity:.16;pointer-events:none;animation:drift 9s ease-in-out infinite}
+.drift{position:absolute;color:var(--ac);opacity:.07;pointer-events:none;animation:drift 9s ease-in-out infinite}
 @keyframes drift{50%{transform:translate(18px,-40px) rotate(8deg)}0%,100%{transform:rotate(-8deg)}}
 .name{position:absolute;inset:0;margin:0;font-family:var(--serif);font-weight:300;pointer-events:none;transition:transform .8s var(--ease)}
 .name .w{position:absolute;left:32px;font-size:clamp(84px,13.5vw,196px);line-height:.8;letter-spacing:-.02em;white-space:nowrap}
@@ -51,7 +51,7 @@ h2.big{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(50px,6.
 .me img{position:absolute;right:60px;bottom:0;height:800px;width:auto;max-width:none;filter:drop-shadow(0 30px 30px rgba(40,20,20,.18));animation:rise 1.3s .5s var(--ease) backwards}
 .role{position:absolute;left:660px;top:78px;margin:0;line-height:1.8;animation:rise 1s .6s var(--ease) backwards}
 .intro{position:absolute;left:40px;top:470px;width:340px;display:flex;flex-direction:column;gap:16px;z-index:3;animation:rise 1s .8s var(--ease) backwards}
-.intro p{margin:0}.intro .txt{font-size:16px;line-height:1.6;color:var(--mut)}
+.intro p{margin:0}.intro .txt{font-family:var(--serif);font-size:26px;line-height:1.25;color:var(--ink)}.irule{display:block;width:60px;height:1px;background:var(--ac)}
 .loc{display:flex;align-items:center;gap:8px}.loc .ic{width:16px;height:16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid #CFC5BF;border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.06em;color:var(--mut);background:rgba(251,249,246,.7);transition:transform .4s,background .4s}.chip .ic{width:16px;height:16px;color:var(--ac)}.chip:hover{transform:translateY(-3px);background:#FBF9F6}
@@ -74,13 +74,13 @@ h2.big{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(50px,6.
 .swash{position:relative;display:inline-block}.swash svg{position:absolute;left:-30%;top:-20%;width:150%;height:140%;overflow:visible;fill:none;stroke:var(--ac);stroke-width:3.5;stroke-linecap:round}
 .grid2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
 .ph{position:relative}.ph>img{width:100%;aspect-ratio:1872/1320;object-fit:cover}
-.pin{position:absolute;left:-30px;bottom:-60px;width:140px;aspect-ratio:4/5;object-fit:cover;transform:rotate(-6deg);border:8px solid #FBF9F6;box-shadow:0 14px 30px rgba(40,20,20,.2);z-index:5}
+.ph>img.pin{position:absolute;left:-30px;bottom:-60px;width:140px;aspect-ratio:4/5;object-fit:cover;transform:rotate(-6deg);border:8px solid #FBF9F6;box-shadow:0 14px 30px rgba(40,20,20,.2);z-index:5}
 .lead{margin:0;font-family:var(--serif);font-size:34px;line-height:1.12}.body{margin:0;font-size:15px;line-height:1.75;color:var(--mut)}
 .stack{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
 /* facts */
-.facts{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,3fr);gap:56px;align-items:center;padding-top:70px;padding-bottom:110px}
-.fact{display:flex;align-items:center;gap:26px;margin:0;padding:6px 0;font-family:var(--serif);font-weight:300;font-size:clamp(32px,4.3vw,64px);line-height:1.04;text-transform:uppercase;color:#6E6360;border-bottom:1px solid var(--line);transition:color .45s,padding-left .6s}
-.fact .ic{width:44px;height:44px;stroke-width:1.2}.fact.on{color:var(--ac);padding-left:24px}
+.facts{padding-top:70px;padding-bottom:110px}.fhead{display:flex;flex-direction:column;gap:10px;margin-bottom:34px}.flist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.fact{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;margin:0;padding:16px 0;border-bottom:1px solid var(--line);color:#6E6360;transition:color .45s,padding-left .6s,background .45s}.fact .ft{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3.6vw,54px);line-height:1.05;text-transform:uppercase}.fact .fd{font-size:14px;line-height:1.6;color:var(--mut)}.fact:hover,.fact:focus-visible{color:var(--ac);padding-left:18px;outline:none}
+.fact .ic{width:40px;height:40px;stroke-width:1.2}
 .fpics{position:relative;aspect-ratio:3/4}.fpics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:10px solid #FBF9F6;box-shadow:0 18px 34px rgba(40,20,20,.2);opacity:0;transition:opacity .6s,transform .8s var(--ease)}.fpics img.on{opacity:1}
 /* what i do */
 .pearl{display:block;width:100%;height:60px;margin-bottom:40px}
@@ -231,21 +231,21 @@ html.locked{overflow:hidden}
 .w .ltr{background:linear-gradient(100deg,var(--ink) 40%,#9C7332 50%,var(--ink) 60%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.1s var(--ease) backwards,shimmer 6s 2s linear infinite;animation-delay:var(--d),calc(2s + var(--d))}
 .w .ltr:hover{background:none;color:var(--ac);-webkit-background-clip:initial}
 .w2 .ltr{animation-delay:calc(var(--d) + .3s),calc(2.3s + var(--d))}
-@media (max-width:980px){.egrid{grid-template-columns:minmax(0,1fr)}.epanel{padding:32px 24px}.collage{aspect-ratio:1/1.15}.wgrid{grid-template-columns:minmax(0,1fr)}.wside{position:static}.wimg{display:none}.wl{padding-right:0}
+@media (max-width:980px){.fact{grid-template-columns:36px minmax(0,1fr);gap:4px 14px}.fact .ic{grid-row:span 2;width:30px;height:30px}.fact .fd{grid-column:2}.egrid{grid-template-columns:minmax(0,1fr)}.epanel{padding:32px 24px}.collage{aspect-ratio:1/1.15}.wgrid{grid-template-columns:minmax(0,1fr)}.wside{position:static}.wimg{display:none}.wl{padding-right:0}
 .links{display:none}.menu{display:block}.links.open{display:flex;position:absolute;top:80px;left:20px;right:20px;flex-direction:column;gap:0;background:#FBF9F6;padding:16px 24px;box-shadow:0 20px 40px rgba(40,20,20,.15);z-index:30}.links.open a{padding:14px 0;border-bottom:1px solid var(--line)}
 .wrap{padding:0 22px}
 .hero{height:auto;padding:20px 22px 90px;display:flex;flex-direction:column}
 .name{position:relative;inset:auto;transform:none!important}.name .w{position:relative;left:auto;top:auto;display:block;font-size:20.5vw}
-.me{position:relative;inset:auto;transform:none!important;height:auto;margin-top:-6vw;display:flex;justify-content:flex-end}.me img{position:relative;right:auto;height:auto;width:48vw;max-width:340px}
+.me{position:relative;inset:auto;transform:none!important;height:auto;margin:18px 0 0;display:flex;justify-content:center}.me img{position:relative;right:auto;height:auto;width:72vw;max-width:380px}
 .role,.hint,.staff{display:none}
-.intro{position:relative;left:auto;top:auto;width:auto;margin-top:-42vw;max-width:48vw}
+.intro{position:relative;left:auto;top:auto;width:auto;margin-top:26px;max-width:none}
 .seal{position:relative;left:auto;bottom:auto;width:118px;height:118px;margin-top:26px}
-.grid2,.grid2b,.facts,.cards{grid-template-columns:minmax(0,1fr)}.card:nth-child(2){margin-top:0}.fpics{display:none}.pin{width:100px;left:-8px;bottom:-40px}
+.grid2,.grid2b,.facts,.cards{grid-template-columns:minmax(0,1fr)}.card:nth-child(2){margin-top:0}.fpics{display:none}.ph>img.pin{width:100px;left:-8px;bottom:-40px}
 .fan{flex-wrap:wrap;gap:12px}.fan button{width:46%}.fan button+button{margin-left:0}
 .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.lb img{max-width:78vw}.lb{gap:10px;padding:14px}
 .tape-txt{display:none}.tape-btn{padding:6px}
 }
-@media (max-width:560px){.intro{margin-top:12px;max-width:none}.me img{width:62vw}.me{margin-top:-10vw}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.pop{display:none}}
 </style>
 </head>
@@ -272,33 +272,29 @@ html.locked{overflow:hidden}
 <h1 class="name" id="name"><span class="w w1"><span class="ltr" style="--d:0.00s">B</span><span class="ltr" style="--d:0.06s">A</span><span class="ltr" style="--d:0.12s">N</span><span class="ltr" style="--d:0.18s">K</span><span class="ltr" style="--d:0.24s">E</span></span><span class="w w2"><span class="ltr" style="--d:0.00s">B</span><span class="ltr" style="--d:0.06s">A</span><span class="ltr" style="--d:0.12s">L</span><span class="ltr" style="--d:0.18s">O</span><span class="ltr" style="--d:0.24s">G</span><span class="ltr" style="--d:0.30s">U</span><span class="ltr" style="--d:0.36s">N</span></span></h1>
 <div class="me" id="me"><img src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/hero-cutout.webp" alt="Banke Balogun in a grey mermaid gown" fetchpriority="high"></div>
 <p class="role kick">Healthcare<br>solutions engineer</p>
-<div class="intro">
-<p class="loc kick"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12zM14.5 9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/></svg>Los Angeles</p>
-<p class="txt">I’m a healthcare solutions engineer. I also speak, model, and go to a lot of operas.</p>
-<div class="chips"><span class="chip"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h4l2-4 3 8 2-4h7"/></svg>Health tech</span><span class="chip"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg>Speaker</span><span class="chip"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4zM15.5 13a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0z"/></svg>Model</span><span class="chip"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>Opera</span></div>
-<a class="ul" href="about.html">About me →</a>
+<div class="intro"><p class="kick">Los Angeles</p><p class="txt">I’m a healthcare solutions engineer. I also speak, model, and go to a lot of operas.</p><span class="irule"></span><a class="ul" href="about.html">About me →</a>
 </div>
 <a class="seal mag" href="work.html" aria-label="Work with me"><svg aria-hidden="true" viewBox="0 0 150 150"><defs><path id="ring" d="M75,75 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text fill="#F3E9DE" style="font-family:Inter,sans-serif;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase"><textPath href="#ring">Work with me · Work with me · </textPath></text></svg><b>B</b></a>
 <p class="hint">click anywhere</p>
 <div class="torn b"></div>
 </header>
 
-<section class="press wine satin2" aria-label="As seen in"><div class="torn t"></div><div class="mq" aria-hidden="true"><span>VOGUE GERMANY</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ESSENCE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ALLURE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Black Tech Fest London</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>BLACK IS TECH HOUSTON</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>LA Opera League</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>VOGUE GERMANY</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ESSENCE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ALLURE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Black Tech Fest London</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>BLACK IS TECH HOUSTON</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>LA Opera League</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><p class="sr">As seen in Vogue Germany, Essence and Allure. Spoken at Black Tech Fest London, Black Is Tech Houston and LA Opera League.</p><div class="torn b"></div></section>
+<section class="press wine satin2" aria-label="As seen in"><div class="torn t"></div><div class="mq" aria-hidden="true"><span>VOGUE GERMANY</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ESSENCE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ALLURE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Black Tech Fest London</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>BLACK IS TECH HOUSTON</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Opera League Los Angeles</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>VOGUE GERMANY</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ESSENCE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>ALLURE</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Black Tech Fest London</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>BLACK IS TECH HOUSTON</span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span><i>Opera League Los Angeles</i></span><svg class="sp" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><p class="sr">As seen in Vogue Germany, Essence and Allure. Spoken at Black Tech Fest London, Black Is Tech Houston and Opera League Los Angeles.</p><div class="torn b"></div></section>
 
 <section class="about wrap" id="about">
 <h2 class="big rv">ABOUT M<span class="swash">E<svg aria-hidden="true" viewBox="0 0 100 120"><path d="M10 100 C 40 70, 70 40, 92 8"/></svg></span></h2>
 <div class="grid2 rv">
 <div class="ph par" data-s="-0.06"><img src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/about-gown-seated.jpg" alt="Banke seated in a floral ball gown" loading="lazy"><div class="torn b" style="height:50px"></div><img class="vbow" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/deco/velvet-bow.webp" alt="" aria-hidden="true"><img class="pin" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/modeling-denim-flare.jpg" alt="Banke modeling in denim" loading="lazy"></div>
 <div class="stack">
-<p class="lead">I ran hospitals and physician practices for ten years before I moved into healthcare tech.</p>
+<p class="lead">I worked in hospitals and physician practices before I moved into healthcare tech.</p>
 <p class="body">Now I’m a healthcare solutions engineer. I have an MPH from UCLA, and I give talks on health tech and AI. I’m based in Los Angeles and available for work anywhere. I modeled before any of that. Most evenings I’m at the opera.</p>
 <a class="ul kick" href="about.html">Read my story →</a>
 </div></div>
 </section>
 
-<section class="facts wrap" aria-label="Quick facts">
-<div id="facts"><p class="fact rv on" data-i="0" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21V7h16v14M9 21v-4h6v4M12 9v5M9.5 11.5h5M2 21h20"/></svg>10 years in hospitals</p><p class="fact rv" data-i="1" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg>MPH, UCLA</p><p class="fact rv" data-i="2" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>LA-based, available globally</p></div>
-<div class="fpics" aria-hidden="true"><img class="mir" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/deco/mirror.webp" alt=""><img class="on" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/about-gown-seated.jpg" alt="" loading="lazy"><img class="" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/modeling-white-shirt.jpg" alt="" loading="lazy"><img class="" src="https://cdn.jsdelivr.net/gh/bankebalogun/Banke@f30d6f84f370319031bf8bae7f78ad6c67178205/website/assets/model/speaking-btf-panel.jpg" alt="" loading="lazy"></div>
+<section class="facts wrap" aria-labelledby="who-h">
+<div class="fhead rv"><p class="kick">In short</p><h2 class="big hl" id="who-h">WHO I AM</h2></div>
+<ul class="flist"><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h4l2-4 3 8 2-4h7"/></svg><span class="ft">Health tech</span><span class="fd">Healthcare solutions engineer.</span></li><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><span class="ft">UCLA-trained</span><span class="fd">Master of Public Health.</span></li><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span class="ft">Philanthropy</span><span class="fd">Giving back to the communities I come from.</span></li><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg><span class="ft">The arts</span><span class="fd">Opera, ballet and museums. Founder of the Encore Society.</span></li><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg><span class="ft">Speaker</span><span class="fd">Health tech, AI and careers in tech.</span></li><li class="fact rv" tabindex="0"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="ft">Los Angeles</span><span class="fd">Based here. Available anywhere.</span></li></ul>
 </section>
 
 <section class="wrap" id="work">
@@ -417,7 +413,7 @@ if(!red){hero.addEventListener('mousemove',function(e){var r=hero.getBoundingCli
 hero.addEventListener('mouseleave',function(){nm.style.transform=me.style.transform=''});
 var N='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 24.5V7.5l14-3v16" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="8.5" cy="24.5" rx="4.4" ry="3.4" fill="currentColor"/><ellipse cx="22.5" cy="20.5" rx="4.4" ry="3.4" fill="currentColor"/></svg>';
 hero.addEventListener('click',function(e){if(e.target.closest('a,button'))return;var r=hero.getBoundingClientRect();for(var j=0;j<5;j++){var s=document.createElement('span');s.className='pop';s.innerHTML=N;s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';s.style.color=j%2?'#C9A35A':'#7A1424';var z=18+Math.random()*18;s.style.width=s.style.height=z+'px';s.style.setProperty('--dx',Math.round((Math.random()-.5)*160)+'px');s.style.setProperty('--r',Math.round((Math.random()-.5)*60)+'deg');hero.appendChild(s);setTimeout(s.remove.bind(s),1500)}});}
-var fs=document.querySelectorAll('.fact'),fp=document.querySelectorAll('.fpics img');fs.forEach(function(f,i){function on(){fs.forEach(function(x,j){x.classList.toggle('on',i===j);fp[j]&&fp[j].classList.toggle('on',i===j)})}f.addEventListener('mouseenter',on);f.addEventListener('focus',on)});
+
 var shots=[].slice.call(document.querySelectorAll('#fan img')),lb=document.getElementById('lb'),li=lb.querySelector('img'),cur=0,last;
 function show(i){cur=(i+shots.length)%shots.length;li.src=shots[cur].src;li.alt=shots[cur].alt}
 document.querySelectorAll('#fan button').forEach(function(b,i){b.addEventListener('click',function(){last=b;show(i);lb.classList.add('open');lb.querySelector('.x').focus()})});
