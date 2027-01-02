@@ -312,7 +312,36 @@ fieldset.field { border: 0; border-bottom: 1px solid var(--line-d); margin: 0; p
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
 .fform .btn.solid{display:inline-flex;gap:10px;align-items:center;background:#D9B46C;color:#1C0306;border:0;padding:16px 30px;font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}.fform .field select{background:transparent;color:var(--ivory);border:0;font:300 19px var(--sans)}.fform .field select option{color:#1c1416}</style>
 <style>:root{--serif:'Marcellus',Georgia,serif}h1,h2.big,.big,.talk h2,.swatch h2{font-family:'Italiana',Georgia,serif!important;font-weight:400!important;letter-spacing:normal;line-height:1}.logo,.st-n,.name .w,h1.name{font-family:'Italiana',Georgia,serif!important;font-weight:400!important;letter-spacing:normal}</style>
-<style>@media(min-width:1301px){.talk h2{padding-left:150px}}</style></head>
+<style>@media(min-width:1301px){.talk h2{padding-left:150px}}</style><style>
+.wkmenu ul.lines{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;border:0!important;margin-top:40px}
+.wkmenu li{grid-column:span 2;display:flex!important;flex-direction:column;padding:28px!important;border:1px solid rgba(60,20,25,.1)!important;border-radius:6px;background:rgba(255,255,255,.6);transition:transform .3s,box-shadow .3s,border-color .3s}
+.wkmenu li:nth-child(4),.wkmenu li:nth-child(5){grid-column:span 3}
+.wkmenu li:hover{transform:translateY(-4px);box-shadow:0 16px 30px -18px rgba(60,10,20,.4);border-color:rgba(122,20,36,.3)!important}
+.wkmenu li .n{font:italic 400 18px Marcellus,Georgia,serif;color:#7A1424;margin:0 0 10px}
+.wkmenu li b{font:400 28px/1.15 Italiana,Georgia,serif!important;color:#1c1214}
+.wkmenu li p{flex:1;font-size:15px!important;line-height:1.65;color:#4a3a3c;margin:16px 0 0!important;padding-top:14px;border-top:1px solid rgba(60,20,25,.12)}
+.wkask{margin-top:20px;align-self:flex-start;font:500 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7A1424;text-decoration:none;border-bottom:1px solid rgba(122,20,36,.3);padding-bottom:4px;transition:gap .3s,border-color .3s}
+.wkask span{display:inline-block;transition:transform .3s}.wkask:hover span{transform:translateX(4px)}.wkask:hover{border-color:#7A1424}
+.wkcontact .two{align-items:start!important;gap:48px}
+.wkcontact ul.lines li b{font-size:22px!important;word-break:break-word}
+.wkcontact ul.lines a{text-decoration:none}
+.wkcard{background:#F6F1EA;border-radius:6px;padding:30px 30px 32px!important;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);color:#2a1a1c;border:0!important}
+.wkcard-h{font:400 30px/1.15 Italiana,Georgia,serif!important;letter-spacing:normal!important;text-transform:none!important;color:#1c1214!important;margin:0 0 20px!important;border:0!important;padding:0!important}.wkcard::before,.wkcard::after{display:none!important}
+.wkcard form{margin:0;padding:0;background:none;border:0;box-shadow:none}
+.wkcard .field{margin:0 0 20px!important;padding:0!important;border:0!important}
+.wkcard label,.wkcard legend{display:block;color:#7A1424!important;font:500 11px Inter,system-ui,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;margin:0 0 8px;padding:0}
+.wkcard input,.wkcard textarea,.wkcard select{width:100%;box-sizing:border-box;background:rgba(255,255,255,.75)!important;border:1px solid rgba(122,20,36,.16)!important;border-radius:4px!important;padding:14px 16px!important;font:400 16px Inter,system-ui,sans-serif!important;color:#1c1214!important;transition:border-color .2s,box-shadow .2s}
+.wkcard input:focus,.wkcard textarea:focus{outline:none;border-color:#7A1424!important;box-shadow:0 0 0 3px rgba(122,20,36,.1)}
+.wkcard .chips{display:flex!important;flex-wrap:wrap;gap:8px;background:none!important;border:0!important;padding:0!important}
+.wkcard .chip{background:rgba(255,255,255,.75)!important;border:1px solid rgba(122,20,36,.16)!important;border-radius:999px!important;padding:10px 16px!important;font:400 14px Marcellus,Georgia,serif!important;color:#1c1214!important;cursor:pointer;margin:0!important}
+.wkcard .chip[aria-pressed=true]{background:#7A1424!important;color:#F6EEE6!important;border-color:#7A1424!important}
+.wkcard .btn.solid{width:100%;justify-content:center;background:#7A1424;color:#F6EEE6;border:0;border-radius:4px;padding:17px}
+.wkcard .sk{background:linear-gradient(90deg,#eee4dc,#f7f0e8,#eee4dc);border-radius:4px;height:52px}
+.wkcard .note,.wkcard .help,.wkcard .err{color:#7a6a6c;font-size:12px}.wkcard .note:empty{display:none}
+.wkcard .thanks .kick{color:#7A1424}.wkcard .thanks p{font:400 24px/1.3 Italiana,Georgia,serif;color:#1c1214}
+@media(max-width:980px){.wkmenu ul.lines{grid-template-columns:1fr 1fr}.wkmenu li,.wkmenu li:nth-child(n){grid-column:span 1}.wkmenu li:nth-child(5){grid-column:1/-1}}
+@media(max-width:600px){.wkmenu ul.lines{grid-template-columns:1fr}.wkmenu li:nth-child(5){grid-column:auto}.wkcard{padding:22px 18px!important}}
+</style></head>
 <body class="fp"><script>try{sessionStorage.setItem("bb-in","1")}catch(e){}</script>
 <div class="stage" id="stage" role="dialog" aria-label="Welcome">
 <div class="cur l"></div><div class="cur r"></div><div class="valance"></div>
@@ -331,8 +360,8 @@ fieldset.field { border: 0; border-bottom: 1px solid var(--line-d); margin: 0; p
 </nav>
 <main>
 <header class="fhero wrap"><div class="rv"><p class="kick">Work with me</p><h1 class="hl">Let’s work</h1><p class="lead">It always starts with a short call, so we can see if it’s a fit.</p><a class="btn gold mag" href="#contact">Get in touch</a></div><figure class="pol rv"><img src="https://static.wixstatic.com/media/328fff_9299fbcaa591457a948de355a8823ee0~mv2.jpg/v1/fit/w_1400,h_1400,q_90/328fff_9299fbcaa591457a948de355a8823ee0~mv2.jpg" alt="Banke Balogun in a burgundy dress" fetchpriority="high"><figcaption>let’s talk</figcaption></figure></header>
-<section class="card rv"><p class="kick">What I do</p><h2 class="big hl">THE MENU</h2><ul class="lines"><li class="rv"><span class="n">01</span><b>Health tech advisory</b><p>If your organization is changing how it runs or bringing in AI, I can help you pick the right tools and roll them out so they work for patients and staff.</p></li><li class="rv"><span class="n">02</span><b>Speaking</b><p>Keynotes, panels, fireside chats, workshops and moderation.</p></li><li class="rv"><span class="n">03</span><b>Career and personal brand</b><p>One-on-one sessions for people moving into tech from a different path, and women stepping into leadership.</p></li><li class="rv"><span class="n">04</span><b>Opera and ballet 101</b><p>Relaxed intro sessions for corporate events, hosted dinners and groups going to a show. In person or virtual.</p></li><li class="rv"><span class="n">05</span><b>Partnerships</b><p>Videos and campaigns with arts organizations and brands.</p></li></ul></section>
-<section class="card dark rv" id="contact"><div class="two"><div><p class="kick">Get in touch</p><h2 class="big hl">SAY HELLO</h2><p class="body intro-p">A few lines is plenty. I’ll get back to you to set up a call.</p><ul class="lines"><li><span class="n">@</span><a href="mailto:bankebalogun@gmail.com"><b>bankebalogun@gmail.com</b></a></li><li><span class="n">✦</span><b>Los Angeles</b><p>Available anywhere.</p></li></ul></div><div class="fform"><form class="form" data-form-id="6f656bc5-50ef-4ec7-82b2-3adca8cdb9a2" novalidate>
+<section class="card rv wkmenu"><p class="kick">What I do</p><h2 class="big hl">THE MENU</h2><ul class="lines"><li class="rv"><span class="n">01</span><b>Health tech advisory</b><p>If your organization is changing how it runs or bringing in AI, I can help you pick the right tools and roll them out so they work for patients and staff.</p><a class="wkask" href="#contact">Ask about this <span aria-hidden="true">→</span></a></li><li class="rv"><span class="n">02</span><b>Speaking</b><p>Keynotes, panels, fireside chats, workshops and moderation.</p><a class="wkask" href="#contact">Ask about this <span aria-hidden="true">→</span></a></li><li class="rv"><span class="n">03</span><b>Career and personal brand</b><p>One-on-one sessions for people moving into tech from a different path, and women stepping into leadership.</p><a class="wkask" href="#contact">Ask about this <span aria-hidden="true">→</span></a></li><li class="rv"><span class="n">04</span><b>Opera and ballet 101</b><p>Relaxed intro sessions for corporate events, hosted dinners and groups going to a show. In person or virtual.</p><a class="wkask" href="#contact">Ask about this <span aria-hidden="true">→</span></a></li><li class="rv"><span class="n">05</span><b>Partnerships</b><p>Videos and campaigns with arts organizations and brands.</p><a class="wkask" href="#contact">Ask about this <span aria-hidden="true">→</span></a></li></ul></section>
+<section class="card dark rv wkcontact" id="contact"><div class="two"><div><p class="kick">Get in touch</p><h2 class="big hl">SAY HELLO</h2><p class="body intro-p">A few lines is plenty. I’ll get back to you to set up a call.</p><ul class="lines"><li><span class="n">@</span><a href="mailto:bankebalogun@gmail.com"><b>bankebalogun@gmail.com</b></a></li><li><span class="n">✦</span><b>Los Angeles</b><p>Available anywhere.</p></li></ul></div><div class="fform wkcard"><p class="wkcard-h">Send a note</p><form class="form" data-form-id="6f656bc5-50ef-4ec7-82b2-3adca8cdb9a2" novalidate>
 <div class="wf-fields" aria-busy="true"><div class="field sk"></div><div class="field sk"></div><div class="field sk"></div></div>
 <button class="btn solid" type="submit" disabled>Send <span class="arw" aria-hidden="true">→</span></button>
 <p class="note" aria-live="polite"></p>
